@@ -1,0 +1,11 @@
+Nombre producto  -  Cantidad  -  Subtotal
+Notebook Lenovo  -  5  -  4500002.0
+Auriculares Sony  -  16  -  560004.8
+Disco SSD 1TB  -  18  -  1260012.5999999999
+Impresora HP  -  8  -  1440004.8
+Parlantes Genius  -  12  -  300010.80000000005
+Memoria RAM 16GB  -  30  -  1200024.0
+Teclado Redragon  -  11  -  253001.09999999998
+Monitor Samsung 24  -  8  -  960001.6
+Mouse Logitech  -  13  -  195000.0
+TOTAL A PAGAR: $1.06680617E7
